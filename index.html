@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Video Background</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="video-background">
+      <video
+        id="bg-video"
+        class="video"
+        preload="metadata"
+        muted
+        playsinline
+        crossorigin="anonymous"
+        aria-hidden="true"
+      >
+        <source
+          src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          type="video/mp4"
+        />
+      </video>
+      <div class="video-overlay"></div>
+      <div class="video-fallback" role="status" aria-live="polite">
+        Background video unavailable. Scroll to explore the content.
+      </div>
+    </div>
+
+    <main class="content">
+      <section class="hero">
+        <p class="eyebrow">Immersive Experience</p>
+        <h1>Scroll to Reveal the Motion</h1>
+        <p>
+          This page links the background video to your scroll position, creating a
+          cinematic feel as you move down the content.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Built for Smooth Scrolling</h2>
+        <p>
+          The video scrubber is updated on each scroll event so the motion always
+          matches the page position.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Keep Exploring</h2>
+        <p>
+          Add more content here to extend the scroll length and showcase longer
+          video sequences.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
